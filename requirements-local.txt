@@ -6,7 +6,7 @@
 # in lieu of requirements.txt when running with OCR_ENGINE=paddleocr.
 
 # Common deps shared with the cloud build (requirements.txt minus google-cloud-vision)
-flask==3.0.3
+flask==3.1.3
 gunicorn==22.0.0
 Pillow==10.4.0
 pydantic==2.8.2
